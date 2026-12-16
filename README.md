@@ -1,4 +1,4 @@
-# Flamingo GDPR 
+# WordPress Flamingo GDPR Compliancy
 
 [Flamingo](https://wordpress.org/plugins/flamingo/) is a WordPress plugin to record [Contact Form](https://wordpress.org/plugins/contact-form-7/) events. 
 
